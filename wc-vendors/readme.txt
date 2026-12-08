@@ -2,8 +2,8 @@
 Contributors: jkohlbach, RymeraWebCo, Rymera01, smub
 Tags: multivendor, marketplace, multi vendor, product vendors, woocommerce commissions
 Requires at least: 6.2
-Tested up to: 7.1
-Stable tag: 2.7.4
+Tested up to: 7.2
+Stable tag: 2.7.4.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -298,6 +298,12 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 12. Email notifications for admins, customers and vendors
 
 == Changelog ==
+
+= Version 2.7.4.1 - 04th December 2026 =
+ * Bug Fix: The Commission Payout Method dropdown showed raw icon markup as text, not the icon
+ * Security Fix: Hardened the product attributes meta in the vendor product editor, and vendors can no longer write protected product meta (reported by Max Vision via Patchstack)
+ * Security Fix: Hardened vendor downloadable files. Vendors can only use their own files. Use the new wcv_vendor_download_shortcode_allowed and wcv_vendor_download_trusted_hosts filters to allow shortcode downloads or trusted hosts (reported by Rio Rizki Giofani (0xbaaba) via Patchstack)
+ * Security Fix: Hardened the dashboard date pickers. Dashboard scripts load only on the dashboard page or on pages with a dashboard shortcode, not on posts. Use the wcvendors_enqueue_script_is_dashboard_page and wcvendors_enqueue_style_is_dashboard_page filters to load them on other post types (reported by AndrewN (Andrew Nichols) via Patchstack)
 
 = Version 2.7.4 - 26th November 2026 =
  * Feature: Add the new settings app. It is the default settings screen, with grouped menu, search, save bar, email directory, action buttons, webhook health card, and locked previews of WC Vendors Pro and add-on settings. Links to the old settings screen open the matching page in the app
